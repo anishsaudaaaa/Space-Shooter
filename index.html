@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Space Shooter</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/x-icon" href="/5542354.png" />
+  </head>
+  <body>
+    <div id="game-container">
+      <div id="ui">
+        <div id="score">Score: 0</div>
+        <div id="lives">Lives: 3</div>
+        <div id="level">Level: 1</div>
+        <div id="power-up-indicator">Power: None</div>
+      </div>
+      <div id="start-screen" class="screen">
+        <h1>Space Shooter</h1>
+        <p>Use arrow keys to move and spacebar to shoot</p>
+        <button id="start-button">Start Game</button>
+        <div id="high-scores">
+          <h2>High Scores</h2>
+          <ul id="high-scores-list"></ul>
+        </div>
+      </div>
+      <div id="game-over-screen" class="screen hidden">
+        <h1>Game Over</h1>
+        <p>Your Score: <span id="final-score">0</span></p>
+        <button id="restart-button">Play Again</button>
+      </div>
+      <canvas id="game-canvas"></canvas>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>

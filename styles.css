@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(to bottom, #0a0a2a, #1a1a3a);
+  color: white;
+  overflow: hidden;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#game-container {
+  position: relative;
+  width: 800px;
+  height: 600px;
+  box-shadow: 0 0 20px rgba(0, 150, 255, 0.5);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#game-canvas {
+  background: #000;
+  display: block;
+}
+
+#ui {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 10;
+}
+
+#ui div {
+  font-size: 18px;
+  font-weight: bold;
+  text-shadow: 0 0 5px #00aaff;
+}
+
+.screen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 30, 0.8);
+  z-index: 20;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #00aaff;
+  text-shadow: 0 0 10px #00aaff;
+}
+
+p {
+  font-size: 20px;
+  margin-bottom: 30px;
+  max-width: 80%;
+}
+
+button {
+  background: #00aaff;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 10px;
+  transition: all 0.3s;
+  box-shadow: 0 0 10px rgba(0, 170, 255, 0.7);
+}
+
+button:hover {
+  background: #0088cc;
+  transform: scale(1.05);
+}
+
+#high-scores {
+  margin-top: 30px;
+  background: rgba(0, 20, 40, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+#high-scores h2 {
+  margin-bottom: 15px;
+  color: #00ffaa;
+}
+
+#high-scores-list {
+  text-align: left;
+  margin-left: 20px;
+}
+
+#high-scores-list li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.power-up {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.boss-warning {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 36px;
+  color: #ff3300;
+  text-shadow: 0 0 10px #ff3300;
+  animation: warning-flash 0.5s infinite;
+  z-index: 15;
+}
+
+@keyframes warning-flash {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
